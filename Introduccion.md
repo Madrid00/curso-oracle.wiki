@@ -1,0 +1,2 @@
+# Bloques SQL/PL es la estructura basica de un programa en Oracle PL/SQL. Para poder poner a Oracle el modo
+de compilador siempre debes emitir una sola vez por sesion la sentencia `Set Serveroutput on;`
